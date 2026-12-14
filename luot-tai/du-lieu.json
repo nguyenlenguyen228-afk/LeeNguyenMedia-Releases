@@ -202,16 +202,16 @@
  "877529983": {
   "n": 0,
   "os": "win",
-  "ten": "v1.3.9/LeeNguyenMedia-win-Setup.exe"
+  "ten": "v1.3.3.6/LeeNguyenMedia-win-Setup.exe"
  },
  "877536833": {
   "n": 0,
   "os": "mac",
-  "ten": "v1.3.9/LeeNguyenMedia-Mac.dmg"
+  "ten": "v1.3.3.6/LeeNguyenMedia-Mac.dmg"
  },
  "877536835": {
   "n": 0,
   "os": "win",
-  "ten": "v1.3.9/LeeNguyenMedia-Windows.zip"
+  "ten": "v1.3.3.6/LeeNguyenMedia-Windows.zip"
  }
 }
