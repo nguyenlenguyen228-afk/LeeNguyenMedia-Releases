@@ -200,18 +200,23 @@
   "ten": "ketoan-v1.2.0/LeeKeToan-Windows.zip"
  },
  "877529983": {
-  "n": 0,
+  "n": 2,
   "os": "win",
   "ten": "v1.3.3.6/LeeNguyenMedia-win-Setup.exe"
  },
  "877536833": {
-  "n": 0,
+  "n": 2,
   "os": "mac",
   "ten": "v1.3.3.6/LeeNguyenMedia-Mac.dmg"
  },
  "877536835": {
-  "n": 0,
+  "n": 2,
   "os": "win",
   "ten": "v1.3.3.6/LeeNguyenMedia-Windows.zip"
+ },
+ "877612486": {
+  "n": 0,
+  "os": "win",
+  "ten": "v1.3.10/LeeNguyenMedia-win-Setup.exe"
  }
 }
