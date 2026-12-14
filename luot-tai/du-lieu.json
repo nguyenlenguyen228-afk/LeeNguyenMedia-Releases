@@ -232,11 +232,16 @@
  "880140782": {
   "n": 0,
   "os": "win",
-  "ten": "v1.3.11/LeeNguyenMedia-win-Setup.exe"
+  "ten": "v1.3.3.8/LeeNguyenMedia-win-Setup.exe"
  },
  "880146308": {
   "n": 0,
   "os": "mac",
-  "ten": "v1.3.11/LeeNguyenMedia-Mac.dmg"
+  "ten": "v1.3.3.8/LeeNguyenMedia-Mac.dmg"
+ },
+ "880146311": {
+  "n": 0,
+  "os": "win",
+  "ten": "v1.3.3.8/LeeNguyenMedia-Windows.zip"
  }
 }
