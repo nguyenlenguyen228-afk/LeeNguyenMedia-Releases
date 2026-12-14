@@ -248,5 +248,15 @@
   "n": 0,
   "os": "win",
   "ten": "v1.3.12/LeeNguyenMedia-win-Setup.exe"
+ },
+ "880450651": {
+  "n": 0,
+  "os": "mac",
+  "ten": "v1.3.12/LeeNguyenMedia-Mac.dmg"
+ },
+ "880450652": {
+  "n": 0,
+  "os": "win",
+  "ten": "v1.3.12/LeeNguyenMedia-Windows.zip"
  }
 }
