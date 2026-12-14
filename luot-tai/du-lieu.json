@@ -233,5 +233,10 @@
   "n": 0,
   "os": "win",
   "ten": "v1.3.11/LeeNguyenMedia-win-Setup.exe"
+ },
+ "880146308": {
+  "n": 0,
+  "os": "mac",
+  "ten": "v1.3.11/LeeNguyenMedia-Mac.dmg"
  }
 }
