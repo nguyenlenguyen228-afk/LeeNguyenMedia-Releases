@@ -245,17 +245,17 @@
   "ten": "v1.3.3.8/LeeNguyenMedia-Windows.zip"
  },
  "880446686": {
-  "n": 22,
+  "n": 24,
   "os": "win",
   "ten": "v1.3.3.9/LeeNguyenMedia-win-Setup.exe"
  },
  "880450651": {
-  "n": 10,
+  "n": 12,
   "os": "mac",
   "ten": "v1.3.3.9/LeeNguyenMedia-Mac.dmg"
  },
  "880450652": {
-  "n": 11,
+  "n": 12,
   "os": "win",
   "ten": "v1.3.3.9/LeeNguyenMedia-Windows.zip"
  }
